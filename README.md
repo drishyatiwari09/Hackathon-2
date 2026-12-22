@@ -1,2 +1,2 @@
 # Hackathon-2
-Cliamate change ts
+Climate change ts
